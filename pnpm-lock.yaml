@@ -7,8 +7,8 @@ settings:
 catalogs:
   hiveio-toolset:
     '@hiveio/wax':
-      specifier: 1.28.8-stable.261028191145
-      version: 1.28.8-stable.261028191145
+      specifier: 1.28.10-rc1-stable.261211184218
+      version: 1.28.10-rc1-stable.261211184218
   react-toolset:
     '@types/react':
       specifier: 19.3.0
@@ -32,7 +32,7 @@ catalogs:
       version: 6.0.3
 
 overrides:
-  '@hiveio/beekeeper': 1.28.9-rc0-stable.261107004332
+  '@hiveio/beekeeper': 1.28.10
 
 importers:
 
@@ -47,7 +47,7 @@ importers:
     devDependencies:
       '@hiveio/wax':
         specifier: catalog:hiveio-toolset
-        version: 1.28.8-stable.261028191145
+        version: 1.28.10-rc1-stable.261211184218
       '@radix-ui/react-dialog':
         specifier: ^1.1.23
         version: 1.1.23(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -586,8 +586,8 @@ packages:
     resolution: {integrity: sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@hiveio/wax@1.28.8-stable.261028191145':
-    resolution: {integrity: sha1-FT9OHciWwgkExNyutr7xtQRs9Oo=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-1.28.8-stable.261028191145.tgz}
+  '@hiveio/wax@1.28.10-rc1-stable.261211184218':
+    resolution: {integrity: sha1-WpC3sN9WyZkV+/JGuSVhmcvlFJY=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-1.28.10-rc1-stable.261211184218.tgz}
     engines: {node: '>=24'}
 
   '@hiveio/wax@2.0.2':
@@ -2868,7 +2868,7 @@ snapshots:
 
   '@eslint/js@8.57.1': {}
 
-  '@hiveio/wax@1.28.8-stable.261028191145':
+  '@hiveio/wax@1.28.10-rc1-stable.261211184218':
     dependencies:
       events: 3.3.0
 
