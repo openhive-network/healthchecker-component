@@ -157,8 +157,8 @@ importers:
   tests/wax2:
     dependencies:
       '@hiveio/wax':
-        specifier: 2.0.2
-        version: 2.0.2
+        specifier: 2.1.0
+        version: 2.1.0
 
 packages:
 
@@ -590,9 +590,9 @@ packages:
     resolution: {integrity: sha1-WpC3sN9WyZkV+/JGuSVhmcvlFJY=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-1.28.10-rc1-stable.261211184218.tgz}
     engines: {node: '>=24'}
 
-  '@hiveio/wax@2.0.2':
-    resolution: {integrity: sha1-3JurSNe7ALUNgewAEnlsgdbPxHw=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-2.0.2.tgz}
-    engines: {node: ^20.11 || >= 21.2}
+  '@hiveio/wax@2.1.0':
+    resolution: {integrity: sha1-FMxSpiqfWC0NhIIDzoloYXQJx9s=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-2.1.0.tgz}
+    engines: {node: '>=24'}
 
   '@humanwhocodes/config-array@0.13.0':
     resolution: {integrity: sha512-DZLEEqFWQFiyK6h5YIeynKx7JlvCYWL0cImfSRXZ9l4Sg2efkFGTuFf6vzXjK1cq6IYkU+Eg/JizXw+TD2vRNw==}
@@ -2872,7 +2872,7 @@ snapshots:
     dependencies:
       events: 3.3.0
 
-  '@hiveio/wax@2.0.2':
+  '@hiveio/wax@2.1.0':
     dependencies:
       events: 3.3.0
 
